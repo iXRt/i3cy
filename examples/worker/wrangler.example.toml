@@ -1,0 +1,12 @@
+name = "reference-worker"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+# Fill in your own values. Never commit a real wrangler.toml with
+# production identifiers to a public repository.
+[[kv_namespaces]]
+binding = "STORE"
+id = "YOUR_KV_NAMESPACE_ID"
+
+# Set with: npx wrangler secret put SIGNING_SECRET
+# [vars] must never hold secrets.
