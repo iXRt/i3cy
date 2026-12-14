@@ -1,0 +1,27 @@
+name: Pattern proposal or correction
+description: Propose a new pattern or correct an existing one. No production code, identifiers, or live-site exploit detail.
+labels: ["pattern"]
+body:
+  - type: textarea
+    id: pattern
+    attributes:
+      label: Pattern
+      description: The pattern, written fresh. Do not paste code from any production system.
+    validations:
+      required: true
+  - type: textarea
+    id: legitimate-use
+    attributes:
+      label: Legitimate use preserved
+      description: Which legitimate use does this hardening or design not affect?
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: No secrets, production identifiers, exact thresholds, routes, or data shapes included
+          required: true
+        - label: This is about the reference code, not a live-site security report (those go via the site report page)
+          required: true
