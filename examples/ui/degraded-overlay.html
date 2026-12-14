@@ -1,0 +1,25 @@
+<!-- Same-size in-block degraded state: an unavailable component says so
+     in place, at its own size, with a retry — never a silent blank. -->
+<div class="component" data-state="unavailable" role="status">
+  <div class="component__overlay">
+    <p>Service temporarily unavailable. / 服务暂时不可用。</p>
+    <button type="button" data-retry aria-label="Retry / 重试">↻</button>
+  </div>
+</div>
+<style>
+  .component { position: relative; min-height: 160px; }
+  .component__overlay {
+    position: absolute; inset: 0;
+    display: grid; place-items: center; text-align: center;
+  }
+  .component__overlay button { min-width: 40px; min-height: 40px; }
+  @media (prefers-reduced-motion: reduce) {
+    .component__overlay * { animation: none; transition: none; }
+  }
+</style>
+<script>
+  document.querySelector("[data-retry]")?.addEventListener("click", () => {
+    // Re-run the component's load; on success remove the overlay,
+    // on failure keep it and update the message. Never fake success.
+  });
+</script>
