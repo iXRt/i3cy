@@ -1,0 +1,7 @@
+ICY³ Reference Implementation
+Copyright 2026 The ICY³ maintainers
+
+This product includes a sanitized, independently written reference
+implementation of patterns used by the ICY³ community platform
+(i3cy.net). It is not the production codebase. The ICY³ name and marks
+are not licensed under the Apache License 2.0; see Section 6 of LICENSE.
