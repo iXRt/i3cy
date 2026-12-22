@@ -1,8 +1,8 @@
-# ICY³ Reference Implementation
+# Frozen Sitos Reference Implementation
 
 A sanitized, independently written reference implementation of patterns used
 by a Cloudflare Workers–based community platform (the production site that
-inspired it is ICY³ ([i3cy.net](https://i3cy.net)).
+inspired it is icyFrozen｜Universal Fantacy / Frozen Sitos ([icyfrozen.com](https://icyfrozen.com)).
 
 **This is not the production codebase.** Names, routes, thresholds, data
 shapes, and internal structure are deliberately different. Nothing here is
@@ -13,9 +13,9 @@ without the reference becoming a map for targeted attacks on the live site.
 
 ## What's inside
 
-- `docs/PATTERNS.md` — catalog of 14 patterns (write budget, signed media,
+- `docs/PATTERNS.md` — catalog of 16 patterns (write budget, signed media,
   OAuth no-dead-end, captcha cascade, link previews, external embeds,
-  chunked uploads, degraded states, icon buttons, moderation queue, realtime rooms, notifications, tiered durations, search read models), each
+  chunked uploads, degraded states, icon buttons, moderation queue, realtime rooms, notifications, tiered durations, search read models, guard-layer consolidation, degradation ledger), each
   recording what was deliberately omitted from production
 - `docs/ARCHITECTURE.md` — component map and data-flow patterns
 - `docs/SECURITY_MODEL.md` — threat model and the sanitization rules
@@ -45,5 +45,5 @@ npm run scan   # pre-publish secret/identifier scan; must pass
 
 ## License
 
-Apache-2.0 (see `LICENSE` and `NOTICE`). The ICY³ name and marks are not
+Apache-2.0 (see `LICENSE` and `NOTICE`). The Frozen Sitos / icyFrozen names and marks are not
 licensed; see Section 6 of the license.

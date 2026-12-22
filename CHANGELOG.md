@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- Brand sync to Frozen Sitos / icyFrozen (icyfrozen.com primary).
+- Two patterns: guard-layer consolidation (single owner, conditional
+  writes, reference-complete removal) and the degradation ledger
+  (chain-by-chain capability restoration with enhancement).
+- Owner-registry example with tests.
+
 ## 0.1.0 — initial public reference
 
 - Initial reference draft: architecture patterns, security model,

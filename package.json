@@ -1,1 +1,15 @@
-{"description":"Sanitized reference implementation of ICY³ community-platform patterns (Cloudflare Workers). Not production code.","engines":{"node":">=20"},"license":"Apache-2.0","name":"icy3-reference","private":true,"scripts":{"scan":"node scripts/scan.mjs","test":"node --test examples/patterns/test/patterns.test.mjs examples/worker/test/worker.test.mjs"},"type":"module","version":"0.1.0"}
+{
+  "description": "Sanitized reference implementation of Frozen Sitos community-platform patterns (Cloudflare Workers). Not production code.",
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "Apache-2.0",
+  "name": "frozen-sitos-reference",
+  "private": true,
+  "scripts": {
+    "scan": "node scripts/scan.mjs",
+    "test": "node --test examples/patterns/test/patterns.test.mjs examples/worker/test/worker.test.mjs"
+  },
+  "type": "module",
+  "version": "0.2.0"
+}
