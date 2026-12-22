@@ -93,3 +93,22 @@ test("search projection: private never appears, deletion is immediate, counts ag
   assert.equal(idx.search("nonexistent").state, "empty");
   assert.equal(idx.search("").state, "empty");
 });
+
+import { OwnerRegistry } from "../owner-registry.mjs";
+
+test("single owner: second claimant refused, conditional writes skip same value", () => {
+  const reg = new OwnerRegistry();
+  assert.equal(reg.claim("settings-panel", "settings-module").ok, true);
+  const fight = reg.claim("settings-panel", "guard-layer-7");
+  assert.equal(fight.ok, false);
+  assert.equal(fight.owner, "settings-module");
+  let writes = 0;
+  const apply = () => writes++;
+  assert.equal(reg.writeIfChanged("settings-panel", "theme", "dark", apply), true);
+  assert.equal(reg.writeIfChanged("settings-panel", "theme", "dark", apply), false);
+  assert.equal(reg.writeIfChanged("settings-panel", "theme", "light", apply), true);
+  assert.equal(writes, 2);
+  assert.equal(reg.release("settings-panel", "guard-layer-7"), false);
+  assert.equal(reg.release("settings-panel", "settings-module"), true);
+  assert.equal(reg.claim("settings-panel", "settings-module-v2").ok, true);
+});
