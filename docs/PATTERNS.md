@@ -22,8 +22,10 @@ so the omission is a decision, not an oversight.
 | 13 | Tiered media durations | `patterns/tiered-durations.md` | Production tier values |
 | 14 | Search read models | `patterns/search-read-models.md` | Production ranking weights, index layout |
 
-Runnable sketches for #11–#14 live in `examples/patterns/` with tests.
-The initial catalog is complete; new patterns are added only after the
-production version stabilizes.
+| 15 | Guard-layer consolidation: one owner per component | `patterns/guard-layer-consolidation.md` | Production layer inventory, component names, timings |
+| 16 | The degradation ledger: restoring capability chain by chain | `patterns/degradation-ledger.md` | Production chain list and degradation history |
+
+Runnable sketches for #11–#15 live in `examples/patterns/` with tests.
+New patterns are added only after the production version stabilizes.
 A pattern is added only after the production version is stable and any
 related hardening has landed (see `SYNC_POLICY.md`).
