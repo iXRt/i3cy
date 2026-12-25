@@ -4,6 +4,9 @@ A sanitized, independently written reference implementation of patterns used
 by a Cloudflare Workers–based community platform (the production site that
 inspired it is icyFrozen｜Universal Fantacy / Frozen Sitos ([icyfrozen.com](https://icyfrozen.com)).
 
+The production brand mark itself is not part of this reference; only
+the patterns around it are documented.
+
 **This is not the production codebase.** Names, routes, thresholds, data
 shapes, and internal structure are deliberately different. Nothing here is
 copied from production, and production secrets, identifiers, and operational
@@ -13,9 +16,9 @@ without the reference becoming a map for targeted attacks on the live site.
 
 ## What's inside
 
-- `docs/PATTERNS.md` — catalog of 16 patterns (write budget, signed media,
+- `docs/PATTERNS.md` — catalog of 17 patterns (write budget, signed media,
   OAuth no-dead-end, captcha cascade, link previews, external embeds,
-  chunked uploads, degraded states, icon buttons, moderation queue, realtime rooms, notifications, tiered durations, search read models, guard-layer consolidation, degradation ledger), each
+  chunked uploads, degraded states, icon buttons, moderation queue, realtime rooms, notifications, tiered durations, search read models, guard-layer consolidation, degradation ledger, loading logo base), each
   recording what was deliberately omitted from production
 - `docs/ARCHITECTURE.md` — component map and data-flow patterns
 - `docs/SECURITY_MODEL.md` — threat model and the sanitization rules

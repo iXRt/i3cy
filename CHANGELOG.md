@@ -7,6 +7,8 @@
   writes, reference-complete removal) and the degradation ledger
   (chain-by-chain capability restoration with enhancement).
 - Owner-registry example with tests.
+- Loading logo base pattern (first-paint code-drawn identity, mark
+  geometry and palette deliberately omitted).
 
 ## 0.1.0 — initial public reference
 
