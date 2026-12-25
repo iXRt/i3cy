@@ -24,6 +24,7 @@ so the omission is a decision, not an oversight.
 
 | 15 | Guard-layer consolidation: one owner per component | `patterns/guard-layer-consolidation.md` | Production layer inventory, component names, timings |
 | 16 | The degradation ledger: restoring capability chain by chain | `patterns/degradation-ledger.md` | Production chain list and degradation history |
+| 17 | Loading logo base: first-paint identity without an image | `patterns/loading-logo-base.md` | Exact mark geometry, palette values, asset routes |
 
 Runnable sketches for #11–#15 live in `examples/patterns/` with tests.
 New patterns are added only after the production version stabilizes.
